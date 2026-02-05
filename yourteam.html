@@ -1,20 +1,20 @@
 <!DOCTYPE html>
-<html lang="en" xmlns:th="http://www.thymeleaf.org"><head>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>View Your Team</title>
-    <link rel="icon" th:href="@{/images/icon.jpeg}">
-    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="icon" href="images/icon.jpeg">
+    <link rel="stylesheet" href="style.css">
 
 </head>
 <body>
     <nav>
-        <div class="logo"><a th:href="@{/index}">Fantasy T20WC</a></div>
+        <div class="logo"><a href="index.html">Fantasy T20WC</a></div>
         <ul class="navlink">
-        <li><a th:href="@{/teambuilder}" >Team Builder</a></li>
-        <li><a th:href="@{/yourteam}">Your Team</a></li>
-        <li><a th:href="@{/leaderboard}">League Leaderboard</a></li>
+        <li><a href="teambuilder.html" >Team Builder</a></li>
+        <li><a href="yourteam.html">Your Team</a></li>
+        <li><a href="leaderboard.html">League Leaderboard</a></li>
         </ul>
     </nav>
     <div class="container2B">
@@ -27,16 +27,16 @@
     </div>
     <h2>Your Team:</h2>
     <div class="container">
-        <img th:src="@{/images/cricket-background.png}" id="team-background">
+        <img src="images/cricket-background.png" id="team-background">
         <div class="team">
-            <div th:each="slot : ${team}">
-            <button class="player-slot" th:attr="data-slot=${slot.slot}" >
-                <img class="player-img" th:src="@{/images/cricket-player.png}" alt="">
-                <span class="player-id"th:text="${slot.player.playerName}"></span>
+            <div each="slot : ${team}">
+            <button class="player-slot" attr="data-slot=${slot.slot}" >
+                <img class="player-img" src="images/cricket-player.png" alt="">
+                <span class="player-id"text="${slot.player.playerName}"></span>
             </button>
             </div>
         </div>
     </div>
-<script src="/js/yourteam.js"></script>
+<script src="yourteam.js"></script>
 </body>
 </html>

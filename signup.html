@@ -1,36 +1,43 @@
 <!DOCTYPE html>
-<html lang="en" xmlns:th="http://www.thymeleaf.org"><head>
+<html lang="en">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sign Up</title>
-    <link rel="icon" th:href="@{/images/icon.jpeg}">
-    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="icon" href="images/icon.jpeg">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body id="login-page">
     <section id="login-section">
-        <form th:action="@{/signup}" method="post" th:object="${user}">
+        <form id="signupForm">
             <h1>Fantasy T20WC Sign Up</h1>
+
             <div class="inputbox">
-                <label for="">Name:</label>
-                <input type="text" th:field="*{username}" required>
+                <label>Name:</label>
+                <input type="text" id="username" required>
             </div>
+
             <div class="inputbox">
-                <label for="">Email:</label>
-                <input type="email" th:field="*{email}" required>
+                <label>Email:</label>
+                <input type="email" id="email" required>
             </div>
-            <div th:if="${error}" class="alert-danger">
-                <p th:text="${error}"></p>
+
+            <div id="errorBox" class="alert-danger" style="display:none;">
+                <p id="errorMessage"></p>
             </div>
+
             <div class="inputbox">
-                <label for="">Password:</label>
-                <input type="password" th:field="*{password}"required>
+                <label>Password:</label>
+                <input type="password" id="password" required>
             </div>
+
             <button type="submit">Sign Up</button>
+
             <div class="register">
-                <p>Already have an account? <a th:href="@{/login}">Log in</a></p>
+                <p>Already have an account? <a href="login.html">Log in</a></p>
             </div>
         </form>
     </section>
+
+<script src="signup.js"></script>
 </body>
-<script src="../static/js/signup.js"></script>
 </html>

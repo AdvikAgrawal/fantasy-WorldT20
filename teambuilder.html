@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="en" xmlns:th="http://www.thymeleaf.org"><head>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Build your team</title>
-    <link rel="icon" th:href="@{/images/icon.jpeg}">
-    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="icon" href="images/icon.jpeg">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <nav>
-        <div class="logo"><a th:href="@{/index}">Fantasy T20WC</a></div>
+        <div class="logo"><a href="index.html">Fantasy T20WC</a></div>
         <ul class="navlink">
-        <li><a th:href="@{/teambuilder}" >Team Builder</a></li>
-        <li><a th:href="@{/yourteam}">Your Team</a></li>
-        <li><a th:href="@{/leaderboard}">League Leaderboard</a></li>
+        <li><a href="teambuilder.html" >Team Builder</a></li>
+        <li><a href="yourteam.html">Your Team</a></li>
+        <li><a href="leaderboard.html">League Leaderboard</a></li>
         </ul>
     </nav>
 <div class="container2B">
@@ -48,50 +48,50 @@
 <p> Choose 11 players to compete in the fantasy tournament!</p>
 </div>
 <div class="container">
-    <img th:src="@{/images/cricket-background.png}" id="team-background">
+    <img src="images/cricket-background.png" id="team-background">
     <div class="team">
         <button class="player-slot" data-slot="1" >
-            <img class="player-img" th:src="@{/images/cricket-player.png}" alt="">
+            <img class="player-img" src="images/cricket-player.png" alt="">
             <span class="player-id"></span>
         </button>
         <button class="player-slot" data-slot="2">
-            <img class="player-img" th:src="@{/images/cricket-player.png}" alt="">
+            <img class="player-img" src="images/cricket-player.png" alt="">
             <span class="player-id"></span>
         </button>
         <button class="player-slot" data-slot="3">
-            <img class="player-img" th:src="@{/images/cricket-player.png}" alt="">
+            <img class="player-img" src="images/cricket-player.png" alt="">
             <span class="player-id"></span>
         </button>
         <button class="player-slot" data-slot="4">
-            <img class="player-img" th:src="@{/images/cricket-player.png}" alt="">
+            <img class="player-img" src="images/cricket-player.png" alt="">
             <span class="player-id"></span>
         </button>
         <button class="player-slot" data-slot="5">
-            <img class="player-img" th:src="@{/images/cricket-player.png}" alt="">
+            <img class="player-img" src="images/cricket-player.png" alt="">
             <span class="player-id"></span>
         </button>
         <button class="player-slot" data-slot="6">
-            <img class="player-img" th:src="@{/images/cricket-player.png}" alt="">
+            <img class="player-img" src="images/cricket-player.png" alt="">
             <span class="player-id"></span>
         </button>
         <button class="player-slot" data-slot="7">
-            <img class="player-img" th:src="@{/images/cricket-player.png}" alt="">
+            <img class="player-img" src="images/cricket-player.png" alt="">
             <span class="player-id"></span>
         </button>
         <button class="player-slot" data-slot="8">
-            <img class="player-img" th:src="@{/images/cricket-player.png}" alt="">
+            <img class="player-img" src="images/cricket-player.png" alt="">
             <span class="player-id"></span>
         </button>
         <button class="player-slot" data-slot="9">
-            <img class="player-img" th:src="@{/images/cricket-player.png}" alt="">
+            <img class="player-img" src="images/cricket-player.png" alt="">
             <span class="player-id"></span>
         </button>
         <button class="player-slot" data-slot="10">
-            <img class="player-img" th:src="@{/images/cricket-player.png}" alt="">
+            <img class="player-img" src="images/cricket-player.png" alt="">
             <span class="player-id"></span>
         </button>
         <button class="player-slot" data-slot="11">
-            <img class="player-img" th:src="@{/images/cricket-player.png}" alt="">
+            <img class="player-img" src="images/cricket-player.png" alt="">
             <span class="player-id"></span>
         </button>
     </div>
@@ -109,6 +109,6 @@
     <button id="submitTeam" onclick="saveSquad()">Create Team</button>
 </div>
 
-<script src="/js/teambuilder.js"></script>
+<script src="teambuilder.js"></script>
 </body>
 </html>

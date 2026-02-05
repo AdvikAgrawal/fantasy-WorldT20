@@ -1,19 +1,19 @@
 <!DOCTYPE html>
-<html lang="en" xmlns:th="http://www.thymeleaf.org"><head>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Leaderboard</title>
-    <link rel="icon" th:href="@{/images/icon.jpeg}">
-    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="icon" href="images/icon.jpeg">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <nav>
-        <div class="logo"><a th:href="@{/index}">Fantasy T20WC</a></div>
+        <div class="logo"><a href="index.html">Fantasy T20WC</a></div>
         <ul class="navlink">
-        <li><a th:href="@{/teambuilder}" >Team Builder</a></li>
-        <li><a th:href="@{/yourteam}">Your Team</a></li>
-        <li><a th:href="@{/leaderboard}">League Leaderboard</a></li>
+        <li><a href="teambuilder.html" >Team Builder</a></li>
+        <li><a href="yourteam.html">Your Team</a></li>
+        <li><a href="leaderboard.html">League Leaderboard</a></li>
         </ul>
     </nav>
     <h1>COMING SOON!!</h1>
@@ -31,6 +31,6 @@
         </tbody>
     </table>
     </div>
-<script src="/js/leaderboard.js"></script>
+<script src="leaderboard.js"></script>
 </body>
 </html>
